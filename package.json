@@ -1,0 +1,34 @@
+{
+    "name": "em-ports",
+    "version": "1.0.0",
+    "description": "Beautiful CLI port manager. See what's running, kill processes by port.",
+    "main": "index.js",
+    "bin": {
+        "em-ports": "./bin/cli.js",
+        "ports": "./bin/cli.js"
+    },
+    "scripts": {
+        "start": "node bin/cli.js",
+        "test": "node bin/cli.js --help"
+    },
+    "keywords": [
+        "port",
+        "ports",
+        "process",
+        "kill",
+        "cli",
+        "terminal",
+        "network",
+        "developer-tools"
+    ],
+    "author": "Emrys <https://github.com/iamthearsh>",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/iamthearsh/EM-Ports.git"
+    },
+    "engines": {
+        "node": ">=14.0.0"
+    },
+    "dependencies": {}
+}
